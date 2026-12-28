@@ -1,0 +1,1204 @@
+{
+ "$schema": "https://raw.githubusercontent.com/AlejoMFernandez/kit-demos/main/docs/cliente.schema.json",
+ "id": "emilia-cafe",
+ "nombre": "Emilia Café",
+ "pais": "AR",
+ "idioma": "es",
+ "modo": "demo",
+ "whatsapp": "5491127892100",
+ "instagram": "somosemiliacafe",
+ "prefijoPedido": "EM",
+ "supabase": {
+  "url": "",
+  "anonKey": ""
+ },
+ "marca": {
+  "logo": "img/logo.svg",
+  "logoPanel": "img/logo-claro.svg",
+  "logoClaro": "img/logo-claro.svg",
+  "isotipo": "img/isotipo.png",
+  "favicon": "img/favicon.png",
+  "colores": {
+   "fondo": "#FAF7EA",
+   "superficie": "#FBFCF8",
+   "texto": "#3F4C38",
+   "primario": "#3F4C38",
+   "sobrePrimario": "#FBFCF8",
+   "acento": "#F2C14E",
+   "sobreAcento": "#3F4C38",
+   "borde": "#CDD3C0"
+  },
+  "fuentes": {
+   "titulos": "'Shantell Sans', cursive",
+   "texto": "'Urbanist', system-ui, sans-serif",
+   "googleFonts": "",
+   "css": "css/fuentes.css"
+  },
+  "estilo": {
+   "forma": "redondeada",
+   "sombra": "ninguna",
+   "borde": "3px",
+   "mayusculas": false
+  }
+ },
+ "modulos": {
+  "carta": true,
+  "carrito": true,
+  "reservas": false,
+  "admin": true,
+  "tienda": true
+ },
+ "horarios": {
+  "lun": [
+   [
+    "08:00",
+    "20:00"
+   ]
+  ],
+  "mar": [
+   [
+    "08:00",
+    "20:00"
+   ]
+  ],
+  "mie": [
+   [
+    "08:00",
+    "20:00"
+   ]
+  ],
+  "jue": [
+   [
+    "08:00",
+    "20:00"
+   ]
+  ],
+  "vie": [
+   [
+    "08:00",
+    "20:00"
+   ]
+  ],
+  "sab": [
+   [
+    "08:00",
+    "20:00"
+   ]
+  ],
+  "dom": [
+   [
+    "08:00",
+    "20:00"
+   ]
+  ]
+ },
+ "sucursales": [
+  {
+   "id": "florida",
+   "nombre": "Florida",
+   "direccion": "San Martín 1602",
+   "barrio": "Florida, Vicente López",
+   "whatsapp": "5491127892100",
+   "horarios": {
+    "lun": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ],
+    "mar": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ],
+    "mie": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ],
+    "jue": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ],
+    "vie": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ],
+    "sab": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ],
+    "dom": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "saavedra",
+   "nombre": "Saavedra",
+   "direccion": "Crisólogo Larralde 4495",
+   "barrio": "Saavedra, CABA",
+   "whatsapp": "5491128742776",
+   "horarios": {
+    "lun": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ],
+    "mar": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ],
+    "mie": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ],
+    "jue": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ],
+    "vie": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ],
+    "sab": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ],
+    "dom": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ]
+   }
+  }
+ ],
+ "pedidos": {
+  "salidas": [
+   "whatsapp",
+   "mercadopago"
+  ],
+  "tipos": [
+   "retiro"
+  ],
+  "envio": 0,
+  "minimo": 0,
+  "sinPrecio": "a_confirmar",
+  "retiroHoy": {
+   "cadaMin": 15,
+   "prepMin": 15,
+   "asap": true
+  },
+  "encargo": {
+   "anticipacionHoras": 0,
+   "diasAdelante": 21,
+   "franjas": [
+    {
+     "id": "manana",
+     "nombre": "Mañana",
+     "desde": "08:00",
+     "hasta": "13:00"
+    },
+    {
+     "id": "tarde",
+     "nombre": "Tarde",
+     "desde": "13:00",
+     "hasta": "20:00"
+    }
+   ]
+  }
+ },
+ "pagos": {
+  "mercadopago": {
+   "endpoint": "https://kit-demos-amf.vercel.app/api/mp-preference",
+   "modo": "sandbox"
+  }
+ },
+ "carta": {
+  "categorias": [
+   {
+    "id": "combos",
+    "nombre": "Combos",
+    "orden": 0
+   },
+   {
+    "id": "cafe",
+    "nombre": "Cafés de especialidad",
+    "orden": 1
+   },
+   {
+    "id": "saborizados",
+    "nombre": "Saborizados",
+    "orden": 2
+   },
+   {
+    "id": "otras",
+    "nombre": "Otras variedades",
+    "orden": 3
+   },
+   {
+    "id": "pasteleria",
+    "nombre": "Pastelería",
+    "orden": 4
+   },
+   {
+    "id": "tortas",
+    "nombre": "Tortas",
+    "orden": 5
+   },
+   {
+    "id": "salados",
+    "nombre": "Salados",
+    "orden": 6
+   },
+   {
+    "id": "desayunos",
+    "nombre": "Desayunos y meriendas",
+    "orden": 7
+   },
+   {
+    "id": "jugos",
+    "nombre": "Jugos y licuados",
+    "orden": 8
+   },
+   {
+    "id": "tragos",
+    "nombre": "Tragos",
+    "orden": 9
+   },
+   {
+    "id": "bebidas",
+    "nombre": "Bebidas",
+    "orden": 10
+   },
+   {
+    "id": "cajas",
+    "nombre": "Cajas para regalar",
+    "orden": 20,
+    "tienda": true,
+    "anticipacionHoras": 48
+   }
+  ],
+  "productos": [
+   {
+    "id": "combo-1",
+    "categoria": "combos",
+    "nombre": "Combo 1 · Medialunas",
+    "precio": 11000,
+    "orden": 0,
+    "descripcion": "2 medialunas de manteca, con café o té",
+    "foto": "img/c/medias.webp",
+    "opciones": [
+     {
+      "id": "bebida",
+      "nombre": "Para tomar",
+      "valores": [
+       {
+        "id": "cafe",
+        "nombre": "Café"
+       },
+       {
+        "id": "te",
+        "nombre": "Té"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "combo-2",
+    "categoria": "combos",
+    "nombre": "Combo 2 · Tostado",
+    "precio": 18500,
+    "orden": 1,
+    "descripcion": "Tostado de jamón y queso en pan de molde, con café o limonada",
+    "foto": "img/c/sandwich.webp",
+    "opciones": [
+     {
+      "id": "bebida",
+      "nombre": "Para tomar",
+      "valores": [
+       {
+        "id": "cafe",
+        "nombre": "Café"
+       },
+       {
+        "id": "limonada",
+        "nombre": "Limonada"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "combo-3",
+    "categoria": "combos",
+    "nombre": "Combo 3 · Tostadas",
+    "precio": 14500,
+    "orden": 2,
+    "descripcion": "Tostadas de masa madre, dulce y queso untable, con café o té",
+    "foto": "img/c/tostadas.webp",
+    "opciones": [
+     {
+      "id": "bebida",
+      "nombre": "Para tomar",
+      "valores": [
+       {
+        "id": "cafe",
+        "nombre": "Café"
+       },
+       {
+        "id": "te",
+        "nombre": "Té"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "combo-4",
+    "categoria": "combos",
+    "nombre": "Combo 4 · Torta del día",
+    "precio": 17500,
+    "orden": 3,
+    "descripcion": "Una porción de la torta de hoy, con café o té",
+    "foto": "img/c/torta.webp",
+    "opciones": [
+     {
+      "id": "bebida",
+      "nombre": "Para tomar",
+      "valores": [
+       {
+        "id": "cafe",
+        "nombre": "Café"
+       },
+       {
+        "id": "te",
+        "nombre": "Té"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "combo-5",
+    "categoria": "combos",
+    "nombre": "Combo 5 · Tostón",
+    "precio": 19500,
+    "orden": 4,
+    "descripcion": "Queso crema, palta, crujiente de queso y huevo poché, con café o limonada",
+    "foto": "img/c/toston.webp",
+    "opciones": [
+     {
+      "id": "bebida",
+      "nombre": "Para tomar",
+      "valores": [
+       {
+        "id": "cafe",
+        "nombre": "Café"
+       },
+       {
+        "id": "limonada",
+        "nombre": "Limonada"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "combo-6",
+    "categoria": "combos",
+    "nombre": "Combo 6 · Prensadito",
+    "precio": 19500,
+    "orden": 5,
+    "descripcion": "Croissant prensado con lomito, cheddar, huevo y mostaza, con café o limonada",
+    "foto": "img/c/prensadito.webp",
+    "opciones": [
+     {
+      "id": "bebida",
+      "nombre": "Para tomar",
+      "valores": [
+       {
+        "id": "cafe",
+        "nombre": "Café"
+       },
+       {
+        "id": "limonada",
+        "nombre": "Limonada"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "combo-7",
+    "categoria": "combos",
+    "nombre": "Combo 7 · Chipá",
+    "precio": 12000,
+    "orden": 6,
+    "descripcion": "Una porción de chipá, con café o limonada",
+    "foto": "img/c/chipa.webp",
+    "opciones": [
+     {
+      "id": "bebida",
+      "nombre": "Para tomar",
+      "valores": [
+       {
+        "id": "cafe",
+        "nombre": "Café"
+       },
+       {
+        "id": "limonada",
+        "nombre": "Limonada"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "combo-8",
+    "categoria": "combos",
+    "nombre": "Combo 8 · Huevos",
+    "precio": 13500,
+    "orden": 7,
+    "descripcion": "Huevos revueltos, pan de masa madre y cracker de semillas, con café o limonada",
+    "foto": "img/c/huevos.webp",
+    "opciones": [
+     {
+      "id": "bebida",
+      "nombre": "Para tomar",
+      "valores": [
+       {
+        "id": "cafe",
+        "nombre": "Café"
+       },
+       {
+        "id": "limonada",
+        "nombre": "Limonada"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "espresso",
+    "categoria": "cafe",
+    "nombre": "Espresso",
+    "precio": 4300,
+    "orden": 8
+   },
+   {
+    "id": "espresso-doble",
+    "categoria": "cafe",
+    "nombre": "Espresso doble",
+    "precio": 5200,
+    "orden": 9
+   },
+   {
+    "id": "macchiato",
+    "categoria": "cafe",
+    "nombre": "Macchiato",
+    "precio": 4600,
+    "orden": 10
+   },
+   {
+    "id": "magic",
+    "categoria": "cafe",
+    "nombre": "Magic",
+    "precio": 5800,
+    "orden": 11
+   },
+   {
+    "id": "americano",
+    "categoria": "cafe",
+    "nombre": "Americano",
+    "precio": 5800,
+    "orden": 12,
+    "foto": "img/c/negro.webp"
+   },
+   {
+    "id": "flat-white",
+    "categoria": "cafe",
+    "nombre": "Flat white",
+    "precio": 6000,
+    "orden": 13,
+    "foto": "img/c/taza.webp"
+   },
+   {
+    "id": "latte",
+    "categoria": "cafe",
+    "nombre": "Latte",
+    "precio": 5800,
+    "orden": 14,
+    "foto": "img/c/taza.webp",
+    "variantes": [
+     {
+      "id": "mediano",
+      "nombre": "Mediano",
+      "precio": 5800
+     },
+     {
+      "id": "grande",
+      "nombre": "Grande",
+      "precio": 6200
+     }
+    ]
+   },
+   {
+    "id": "capuccino",
+    "categoria": "cafe",
+    "nombre": "Capuccino",
+    "precio": 5800,
+    "orden": 15,
+    "variantes": [
+     {
+      "id": "mediano",
+      "nombre": "Mediano",
+      "precio": 5800
+     },
+     {
+      "id": "grande",
+      "nombre": "Grande",
+      "precio": 6200
+     }
+    ]
+   },
+   {
+    "id": "lagrima",
+    "categoria": "cafe",
+    "nombre": "Lágrima",
+    "precio": 5800,
+    "orden": 16,
+    "variantes": [
+     {
+      "id": "mediano",
+      "nombre": "Mediano",
+      "precio": 5800
+     },
+     {
+      "id": "grande",
+      "nombre": "Grande",
+      "precio": 6200
+     }
+    ]
+   },
+   {
+    "id": "extra-shot",
+    "categoria": "cafe",
+    "nombre": "Extra shot",
+    "precio": 1900,
+    "orden": 17
+   },
+   {
+    "id": "sab-vainilla",
+    "categoria": "saborizados",
+    "nombre": "Vainilla",
+    "precio": 8000,
+    "orden": 18,
+    "opciones": [
+     {
+      "id": "temp",
+      "nombre": "¿Cómo?",
+      "valores": [
+       {
+        "id": "caliente",
+        "nombre": "Caliente"
+       },
+       {
+        "id": "frio",
+        "nombre": "Frío"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "sab-avellana",
+    "categoria": "saborizados",
+    "nombre": "Avellana",
+    "precio": 8000,
+    "orden": 19,
+    "opciones": [
+     {
+      "id": "temp",
+      "nombre": "¿Cómo?",
+      "valores": [
+       {
+        "id": "caliente",
+        "nombre": "Caliente"
+       },
+       {
+        "id": "frio",
+        "nombre": "Frío"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "sab-caramel",
+    "categoria": "saborizados",
+    "nombre": "Caramel",
+    "precio": 8000,
+    "orden": 20,
+    "opciones": [
+     {
+      "id": "temp",
+      "nombre": "¿Cómo?",
+      "valores": [
+       {
+        "id": "caliente",
+        "nombre": "Caliente"
+       },
+       {
+        "id": "frio",
+        "nombre": "Frío"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "sab-pistacho",
+    "categoria": "saborizados",
+    "nombre": "Pistacho",
+    "precio": 8000,
+    "orden": 21,
+    "opciones": [
+     {
+      "id": "temp",
+      "nombre": "¿Cómo?",
+      "valores": [
+       {
+        "id": "caliente",
+        "nombre": "Caliente"
+       },
+       {
+        "id": "frio",
+        "nombre": "Frío"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "te",
+    "categoria": "otras",
+    "nombre": "Variedad de té",
+    "precio": 5500,
+    "orden": 22
+   },
+   {
+    "id": "submarino",
+    "categoria": "otras",
+    "nombre": "Submarino",
+    "precio": 7500,
+    "orden": 23
+   },
+   {
+    "id": "affogato",
+    "categoria": "otras",
+    "nombre": "Affogato",
+    "precio": 7000,
+    "orden": 24
+   },
+   {
+    "id": "medialuna",
+    "categoria": "pasteleria",
+    "nombre": "Medialuna de manteca",
+    "precio": 2800,
+    "orden": 25
+   },
+   {
+    "id": "croissant",
+    "categoria": "pasteleria",
+    "nombre": "Croissant",
+    "precio": 4500,
+    "orden": 26,
+    "foto": "img/c/medias.webp"
+   },
+   {
+    "id": "chipa",
+    "categoria": "pasteleria",
+    "nombre": "Chipá",
+    "precio": 6500,
+    "orden": 27,
+    "foto": "img/c/chipa.webp"
+   },
+   {
+    "id": "chipa-relleno",
+    "categoria": "pasteleria",
+    "nombre": "Chipá relleno",
+    "precio": 7000,
+    "orden": 28,
+    "descripcion": "Con lomito y queso azul"
+   },
+   {
+    "id": "scon",
+    "categoria": "pasteleria",
+    "nombre": "Scon de queso y romero",
+    "precio": 6300,
+    "orden": 29
+   },
+   {
+    "id": "pepa",
+    "categoria": "pasteleria",
+    "nombre": "Pepa de maní y frutilla",
+    "precio": 6300,
+    "orden": 30
+   },
+   {
+    "id": "cookie-toffee",
+    "categoria": "pasteleria",
+    "nombre": "Cookie toffee",
+    "precio": 6300,
+    "orden": 31
+   },
+   {
+    "id": "cookie-black",
+    "categoria": "pasteleria",
+    "nombre": "Cookie black",
+    "precio": 6300,
+    "orden": 32
+   },
+   {
+    "id": "barrita",
+    "categoria": "pasteleria",
+    "nombre": "Barrita de frutos secos",
+    "precio": 4500,
+    "orden": 33
+   },
+   {
+    "id": "carrot",
+    "categoria": "pasteleria",
+    "nombre": "Budín carrot cake",
+    "precio": 8800,
+    "orden": 34
+   },
+   {
+    "id": "budin-limon",
+    "categoria": "pasteleria",
+    "nombre": "Budín de limón y moras",
+    "precio": 8800,
+    "orden": 35
+   },
+   {
+    "id": "budin-banana",
+    "categoria": "pasteleria",
+    "nombre": "Budín de banana y chocolate",
+    "precio": 8800,
+    "orden": 36
+   },
+   {
+    "id": "alf-almendras",
+    "categoria": "pasteleria",
+    "nombre": "Alfajor de almendras",
+    "precio": 7700,
+    "orden": 37
+   },
+   {
+    "id": "alf-lemon",
+    "categoria": "pasteleria",
+    "nombre": "Alfajor lemon",
+    "precio": 7000,
+    "orden": 38,
+    "foto": "img/c/lemon.webp"
+   },
+   {
+    "id": "alf-glaseado",
+    "categoria": "pasteleria",
+    "nombre": "Alfajor glaseado",
+    "precio": 7000,
+    "orden": 39
+   },
+   {
+    "id": "roll",
+    "categoria": "pasteleria",
+    "nombre": "Roll de canela",
+    "precio": 6500,
+    "orden": 40,
+    "descripcion": "Con frosting y salted caramel",
+    "foto": "img/c/roll.webp"
+   },
+   {
+    "id": "cheesecake",
+    "categoria": "tortas",
+    "nombre": "Cheesecake vasco",
+    "precio": 12000,
+    "orden": 41,
+    "descripcion": "Con confitura de frutos rojos",
+    "foto": "img/c/cheese.webp"
+   },
+   {
+    "id": "humeda",
+    "categoria": "tortas",
+    "nombre": "Húmeda de choco",
+    "precio": 13000,
+    "orden": 42,
+    "foto": "img/c/choco.webp"
+   },
+   {
+    "id": "emilia",
+    "categoria": "tortas",
+    "nombre": "Emilia",
+    "precio": 12500,
+    "orden": 43,
+    "descripcion": "Vainilla, dulce de leche, crema y bananas"
+   },
+   {
+    "id": "key-lime",
+    "categoria": "tortas",
+    "nombre": "Key lime pie",
+    "precio": 12500,
+    "orden": 44,
+    "descripcion": "Galletas, cremoso de lima y crema batida"
+   },
+   {
+    "id": "chocotorta",
+    "categoria": "tortas",
+    "nombre": "Chocotorta",
+    "precio": 12000,
+    "orden": 45,
+    "foto": "img/c/torta.webp"
+   },
+   {
+    "id": "toston-1",
+    "categoria": "salados",
+    "nombre": "Tostón #1",
+    "precio": 15000,
+    "orden": 46,
+    "descripcion": "Palta, queso crema, crujiente de queso y huevo poché",
+    "foto": "img/c/toston.webp"
+   },
+   {
+    "id": "toston-2",
+    "categoria": "salados",
+    "nombre": "Tostón #2",
+    "precio": 15000,
+    "orden": 47,
+    "descripcion": "Cherrys confitados, stracciatella, láminas de queso y pesto",
+    "foto": "img/c/t2.webp"
+   },
+   {
+    "id": "toston-3",
+    "categoria": "salados",
+    "nombre": "Tostón #3",
+    "precio": 15000,
+    "orden": 48,
+    "descripcion": "Peras caramelizadas, crema de queso azul, portobello, espinaca y nueces"
+   },
+   {
+    "id": "toston-4",
+    "categoria": "salados",
+    "nombre": "Tostón #4",
+    "precio": 19500,
+    "orden": 49,
+    "descripcion": "Salmón ahumado, queso crema, palta, pickles de cebolla, eneldo y sal de sésamo",
+    "foto": "img/c/t4.webp"
+   },
+   {
+    "id": "mbeju",
+    "categoria": "salados",
+    "nombre": "Mbejú",
+    "precio": 18500,
+    "orden": 50,
+    "descripcion": "Tortilla de mandioca y queso, palta, huevos revueltos, panceta y sal de sésamo",
+    "foto": "img/c/mbeju.webp"
+   },
+   {
+    "id": "prensadito",
+    "categoria": "salados",
+    "nombre": "Prensadito",
+    "precio": 15500,
+    "orden": 51,
+    "descripcion": "Croissant prensado con lomito ahumado, cheddar, huevo a la plancha y mostaza",
+    "foto": "img/c/prensadito.webp"
+   },
+   {
+    "id": "croissant-jyq",
+    "categoria": "salados",
+    "nombre": "Croissant con jamón y queso",
+    "precio": 14000,
+    "orden": 52
+   },
+   {
+    "id": "tostado",
+    "categoria": "salados",
+    "nombre": "Tostado de jamón y queso",
+    "precio": 14000,
+    "orden": 53,
+    "descripcion": "En pan de molde"
+   },
+   {
+    "id": "tamago",
+    "categoria": "salados",
+    "nombre": "Tostado tamago",
+    "precio": 16000,
+    "orden": 54,
+    "descripcion": "Jamón natural, queso dambo y huevos cremosos en pan brioche"
+   },
+   {
+    "id": "s-chipa",
+    "categoria": "salados",
+    "nombre": "Sándwich de chipá",
+    "precio": 16000,
+    "orden": 55,
+    "descripcion": "Queso dambo, tomate y pesto"
+   },
+   {
+    "id": "s-pollo",
+    "categoria": "salados",
+    "nombre": "Sándwich de pollo",
+    "precio": 22000,
+    "orden": 56,
+    "descripcion": "Pollo grillado, tomate, espinaca, queso brie y alioli en ciabatta"
+   },
+   {
+    "id": "s-veggie",
+    "categoria": "salados",
+    "nombre": "Sándwich veggie",
+    "precio": 20000,
+    "orden": 57,
+    "descripcion": "Portobellos grillados, queso brie, espinaca, tomate y alioli en ciabatta"
+   },
+   {
+    "id": "wrap",
+    "categoria": "salados",
+    "nombre": "Wrap césar",
+    "precio": 18500,
+    "orden": 58
+   },
+   {
+    "id": "granola",
+    "categoria": "desayunos",
+    "nombre": "Granola bowl",
+    "precio": 16500,
+    "orden": 59,
+    "descripcion": "Yogur estilo griego, granola de la casa y frutas de estación",
+    "foto": "img/c/granola.webp"
+   },
+   {
+    "id": "tostadas",
+    "categoria": "desayunos",
+    "nombre": "Tostadas",
+    "precio": 9500,
+    "orden": 60,
+    "descripcion": "Con dulce de la casa y queso crema",
+    "foto": "img/c/tostadas.webp"
+   },
+   {
+    "id": "huevos",
+    "categoria": "desayunos",
+    "nombre": "Huevos revueltos",
+    "precio": 9000,
+    "orden": 61,
+    "descripcion": "Con pan de masa madre y cracker de semillas",
+    "foto": "img/c/huevos.webp"
+   },
+   {
+    "id": "exprimido",
+    "categoria": "jugos",
+    "nombre": "Exprimido de naranja",
+    "precio": 6000,
+    "orden": 62,
+    "foto": "img/c/naranja.webp",
+    "variantes": [
+     {
+      "id": "vaso",
+      "nombre": "Vaso",
+      "precio": 6000
+     },
+     {
+      "id": "jarra",
+      "nombre": "Jarra",
+      "precio": 23000
+     }
+    ]
+   },
+   {
+    "id": "limonada",
+    "categoria": "jugos",
+    "nombre": "Limonada",
+    "precio": 5500,
+    "orden": 63,
+    "variantes": [
+     {
+      "id": "vaso",
+      "nombre": "Vaso",
+      "precio": 5500
+     },
+     {
+      "id": "jarra",
+      "nombre": "Jarra",
+      "precio": 20000
+     }
+    ]
+   },
+   {
+    "id": "kale",
+    "categoria": "jugos",
+    "nombre": "Kale, manzana y naranja",
+    "precio": 7000,
+    "orden": 64,
+    "foto": "img/c/verde.webp",
+    "variantes": [
+     {
+      "id": "vaso",
+      "nombre": "Vaso",
+      "precio": 7000
+     },
+     {
+      "id": "jarra",
+      "nombre": "Jarra",
+      "precio": 26000
+     }
+    ]
+   },
+   {
+    "id": "frutilla",
+    "categoria": "jugos",
+    "nombre": "Frutilla, naranja y albahaca",
+    "precio": 7000,
+    "orden": 65,
+    "variantes": [
+     {
+      "id": "vaso",
+      "nombre": "Vaso",
+      "precio": 7000
+     },
+     {
+      "id": "jarra",
+      "nombre": "Jarra",
+      "precio": 26000
+     }
+    ]
+   },
+   {
+    "id": "mango",
+    "categoria": "jugos",
+    "nombre": "Mango, banana y naranja",
+    "precio": 7000,
+    "orden": 66,
+    "variantes": [
+     {
+      "id": "vaso",
+      "nombre": "Vaso",
+      "precio": 7000
+     },
+     {
+      "id": "jarra",
+      "nombre": "Jarra",
+      "precio": 26000
+     }
+    ]
+   },
+   {
+    "id": "aperol",
+    "categoria": "tragos",
+    "nombre": "Aperol Spritz",
+    "precio": 13000,
+    "orden": 67
+   },
+   {
+    "id": "gin",
+    "categoria": "tragos",
+    "nombre": "Gin tonic",
+    "precio": 12000,
+    "orden": 68
+   },
+   {
+    "id": "fernet",
+    "categoria": "tragos",
+    "nombre": "Fernet",
+    "precio": 12000,
+    "orden": 69
+   },
+   {
+    "id": "vermu",
+    "categoria": "tragos",
+    "nombre": "Vermú",
+    "precio": 12000,
+    "orden": 70
+   },
+   {
+    "id": "agua",
+    "categoria": "bebidas",
+    "nombre": "Agua mineral",
+    "precio": 5000,
+    "orden": 71
+   },
+   {
+    "id": "agua-sab",
+    "categoria": "bebidas",
+    "nombre": "Agua saborizada",
+    "precio": 5000,
+    "orden": 72
+   },
+   {
+    "id": "gaseosa",
+    "categoria": "bebidas",
+    "nombre": "Gaseosa",
+    "precio": 5500,
+    "orden": 73
+   },
+   {
+    "id": "porron",
+    "categoria": "bebidas",
+    "nombre": "Cerveza porrón",
+    "precio": 6500,
+    "orden": 74
+   },
+   {
+    "id": "caja-regalo",
+    "categoria": "cajas",
+    "nombre": "Caja para regalar",
+    "precio": null,
+    "orden": 99,
+    "descripcion": "Dulces de la casa, con moño y dedicatoria",
+    "foto": "img/cajas.webp"
+   }
+  ]
+ },
+ "cartaQR": {
+  "estilo": "marca",
+  "textos": {
+   "titulo": "La carta de Emilia"
+  }
+ },
+ "textos": {
+  "tuPedido": "Tu bandeja",
+  "verPedido": "Ver mi bandeja",
+  "carritoVacio": "La bandeja está vacía.",
+  "carritoVacioSub": "Elegí un combo y te lo llevo.",
+  "sede": "Local",
+  "laSede": "el local",
+  "waSede": "Local",
+  "todasSedes": "Los dos locales",
+  "sedeRetiro": "¿Por dónde pasás?",
+  "pedidoListo": "¡Ya te lo preparo!",
+  "enviarPedido": "Pedir por WhatsApp"
+ }
+}
